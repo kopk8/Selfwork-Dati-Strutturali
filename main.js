@@ -17,7 +17,7 @@ let array_2 = [
 let frase = [];
 
 // Costruzione della frase usando push
-frase.push(
+console.log(
   array_1[0][0],   // 'un'
   array_1[1][0],   // 'Anello'
   array_1[0][1],   // 'per'
@@ -35,4 +35,4 @@ frase.push(
   array_2[4][1],   // 'buio'
   array_1[0][2]    // 'incatenarli.'
 );
-console.log(frase);
+
